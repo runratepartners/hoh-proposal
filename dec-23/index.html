@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F9F7F6">
+<title>Hunter of Homes · December 23 · RunRate Partners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#F9F7F6;--bg2:#F1ECE6;--card:#FFFDFB;--ink:#1F2A24;--soft:#5A6560;--mute:#8A938E;--line:#DED6CC;--rust:#B5562A;--rust-soft:#F3E6DB;--green:#3E7A55;--green-soft:#E3EFE7;--amber:#9A6B1F;--amber-soft:#F6EBD4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)} h1 em{font-style:italic;font-weight:400;color:var(--rust)}
+h2{font-size:clamp(22px,3.2vw,30px);margin-bottom:6px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-bottom:12px}
+.lede{font-size:17.5px;color:var(--soft);max-width:680px}
+section{padding:48px 0;border-top:1px solid var(--line)} section.alt{background:var(--bg2)}
+.hero{padding:48px 0 44px}
+.logo{height:44px;width:auto;margin-bottom:32px;display:block}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--soft);margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.b{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.b small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:6px}
+.b b{display:block;font-size:16px;line-height:1.3} .b span{display:block;font-size:13.5px;color:var(--soft);margin-top:4px;line-height:1.4}
+.b span.tag,.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap;margin-top:10px}
+.t-ok{background:var(--green-soft);color:var(--green)} .t-ask{background:var(--amber-soft);color:var(--amber)} .t-no{background:var(--rust-soft);color:var(--rust)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.stat .v{font-family:'Libre Baskerville',Georgia,serif;font-size:36px;line-height:1} .stat .v.r{color:var(--rust)} .stat .v.g{color:var(--green)}
+.stat p{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.4}
+.money{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.money h3{font-size:15px;font-weight:700;margin-bottom:4px} .money p{font-size:13.5px;color:var(--soft)}
+.bar{display:flex;height:40px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:700;color:#fff;margin:10px 0 4px}
+.bar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.bar .a{background:var(--green)} .bar .h{background:var(--rust)} .bar .e{background:var(--ink)} .bar .x{background:#B9B2A8}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+table{width:100%;border-collapse:separate;border-spacing:0;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px}
+th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:700;text-align:left;padding:12px;background:var(--bg2);border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:middle} tr:last-child td{border-bottom:0} td b{font-weight:600}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums} th.num{text-align:right}
+tr.tot td{background:var(--bg2);font-weight:700}
+.qs{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:8px;counter-reset:q}
+.qs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px 14px 56px;position:relative;font-size:15px;counter-increment:q}
+.qs li::before{content:counter(q);position:absolute;left:18px;top:13px;font-family:'Libre Baskerville',Georgia,serif;font-size:20px;color:var(--rust)}
+.qs li span{display:block;color:var(--soft);font-size:13.5px;margin-top:3px}
+.qs li.big{border:2px solid var(--rust)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card h3{font-size:16px;font-weight:700;margin-bottom:4px} .card .price{font-family:'Libre Baskerville',Georgia,serif;font-size:24px;margin-bottom:10px}
+.card ul{list-style:none;font-size:14px;color:var(--soft)} .card li{padding:5px 0;border-top:1px solid var(--line)} .card li:first-child{border-top:0}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14.5px}
+.job span{font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.note{font-size:14px;color:var(--soft);margin-top:14px;max-width:780px}
+.close{padding:44px 0 56px} .close p{font-family:'Libre Baskerville',Georgia,serif;font-size:clamp(20px,2.6vw,26px);line-height:1.35;max-width:720px} .close p em{color:var(--rust);font-style:italic}
+footer{padding:26px 0 40px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+@media (max-width:820px){.grid,.stats,.cards,.jobs{grid-template-columns:1fr}table{font-size:13px}th,td{padding:10px 8px}}
+@media print{section{padding:20px 0;break-inside:avoid}.hero{padding:16px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <img class="logo" src="https://hunterofhomes.info/assets/hunter-of-homes-logo-DUVXlMfr.png" alt="Hunter of Homes">
+  <p class="eyebrow">December 23 · where things stand</p>
+  <h1>Everything you asked for on the 10th <em>is live in your portal.</em></h1>
+  <p class="lede">Here's what changed, where the money actually went this year, the few answers we still need from you, and what keeping all this running looks like in January.</p>
+  <div class="meta"><span>Hunter of Homes · ERA Powered</span><span>With RunRate Partners</span><span>portal.hunterofhomes.com</span></div>
+  <div class="grid">
+    <div class="b"><small>Paying agents</small><b>Direct deposit is an option</b><span>Next to check, ACH, wire and Zelle on every closing.</span><span class="tag t-ok">Live</span></div>
+    <div class="b"><small>People who left</small><b>They see one line: call Josh</b><span>Matthew and both Paula profiles are switched off as of Dec 10. Their history stays.</span><span class="tag t-ok">Live</span></div>
+    <div class="b"><small>Your dashboard</small><b>Where the money went</b><span>Agents, Hunter of Homes and ERA, on one card.</span><span class="tag t-ok">Live</span></div>
+    <div class="b"><small>Covered ERA</small><b>Dave, Kaitlyn and Lara</b><span>You pay their ERA through Dec 31. The portal now tracks it as yours.</span><span class="tag t-ok">Live</span></div>
+    <div class="b"><small>Real headcount</small><b>Our login is off your list</b><span>Danny's an admin, not an agent. Counts and Invite All skip him.</span><span class="tag t-ok">Live</span></div>
+    <div class="b"><small>The cap fix</small><b>On your saved deals</b><span>Shows on the ERA preview page. Your saved records get it once you say go.</span><span class="tag t-ask">Your OK</span></div>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <p class="eyebrow">Where the money went · 2026</p>
+  <h2>$1.88M in commissions across 206 deals</h2>
+  <p class="lede">Your saved records show only $2,208 going to ERA. That's because ERA was sitting inside your share. Pulled out, here's the real split.</p>
+
+  <div class="money">
+    <h3>As the records show it today</h3>
+    <div class="bar"><div class="a" style="width:84.3%">Agents $1,585,539</div><div class="h" style="width:12.2%">HoH</div><div class="e" style="width:0.6%"></div><div class="x" style="width:2.9%"></div></div>
+    <p>Hunter of Homes $228,828 · ERA $2,208 · fees $9,463</p>
+  </div>
+  <div class="money">
+    <h3>Corrected, with ERA where it belongs</h3>
+    <div class="bar"><div class="a" style="width:84.3%">Agents $1,585,781</div><div class="h" style="width:10.2%">HoH</div><div class="e" style="width:2.6%"></div><div class="x" style="width:2.9%"></div></div>
+    <p>Hunter of Homes $191,929 · ERA $45,413 (including $17,549 you covered for three agents) · fees $3,158</p>
+    <div class="legend"><span><i style="background:var(--green)"></i>To agents</span><span><i style="background:var(--rust)"></i>To Hunter of Homes</span><span><i style="background:var(--ink)"></i>To ERA and fees</span><span><i style="background:#B9B2A8"></i>Doesn't add up yet</span></div>
+  </div>
+  <p class="note">None of this is new money going out. ERA was already paid. The portal just never wrote it down. About $55,000 of the total doesn't add up on the records, and almost all of that is one deal (question 1 below).</p>
+
+  <table>
+    <thead><tr><th>Covered ERA, July to now</th><th class="num">Deals</th><th class="num">Commission</th><th class="num">ERA you paid</th></tr></thead>
+    <tbody>
+      <tr><td><b>Dave</b></td><td class="num">21</td><td class="num">$190,940.66</td><td class="num">$9,547.04</td></tr>
+      <tr><td><b>Lara</b></td><td class="num">10</td><td class="num">$128,652.48</td><td class="num">$6,432.62</td></tr>
+      <tr><td><b>Kaitlyn</b></td><td class="num">8</td><td class="num">$31,387.55</td><td class="num">$1,569.38</td></tr>
+      <tr class="tot"><td>Total</td><td class="num">39</td><td class="num">$350,980.69</td><td class="num">$17,549.04</td></tr>
+    </tbody>
+  </table>
+  <p class="note">This ends Dec 31. Starting January, all three go back to the same 80/20, $10,000 cap, then 95/5 as everyone else.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <p class="eyebrow">Only you can answer</p>
+  <h2>Nine quick ones, then we can lock the books</h2>
+  <p class="lede">Once these are answered, we apply the cap fix to your saved deals and Daphne's cap shows right.</p>
+  <ul class="qs">
+    <li class="big"><b>Dave, 486 W Main St (July 2)</b><span>Saved as $61,255 in commission, but Dave was paid $6,125. Typo? This one deal is most of the $55K that doesn't add up.</span></li>
+    <li class="big"><b>Dave, 733 Sunset Dr (Dec 7)</b><span>Since you cover his ERA, he'd get $4,849.47. He was paid $4,607.00. Pay him the $242.47, or was this deal different?</span></li>
+    <li><b>Which profile stays?</b><span>Terry Silsby, Brynn Kraus and Daphne each have two logins. Daphne signs in as "Daphne Sosa" but her deals are on "Daphne." We'll merge them the way you want.</span></li>
+    <li><b>Three test logins in your agent list</b><span>They show as agent-test@example.com. OK to clear them out?</span></li>
+    <li><b>Daphne, 1026 E Crescendo</b><span>Your sheet shows no ERA on this one. On purpose?</span></li>
+    <li><b>Nick Sr.</b><span>His 90/10, with ERA 5% listed on top. Does that come out of your 10?</span></li>
+    <li><b>ilene Johnson, flat $375</b><span>Does ERA apply on flat-fee deals? And 17 Shady Ln and 217 Holiday Dr each show up twice.</span></li>
+    <li><b>Gary Hampton, 351 W Main · Vern Manthie, 20 Red Fir</b><span>One-off splits. Is ERA inside these, or on top?</span></li>
+    <li><b>Daphne, 19684 Newell Way</b><span>Portal shows $9,119.98 paid. Your sheet says $8,799.11. Referral out?</span></li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Your scoreboard · first December read</p>
+  <h2>The numbers we said we'd track</h2>
+  <div class="stats">
+    <div class="stat"><div class="v g">1 day</div><p>from check received to agent paid. That's the typical number across the 8 closings with both dates logged so far.</p></div>
+    <div class="stat"><div class="v">41</div><p>agents on the roster once the duplicates and test logins are out. 26 of them have closed a deal this year.</p></div>
+    <div class="stat"><div class="v r">?</div><p>your hours a week on agent questions. You started at 6. Only you know where it is now, and it's the number that matters most.</p></div>
+  </div>
+  <p class="note">Agents per hour of your time started at 6.7. Give us your hours and we'll have the current number. Days to first closing and quarterly retention need a full quarter, so they come in with the January read.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <p class="eyebrow">January</p>
+  <h2>What it takes to keep this running</h2>
+  <p class="lede">The portal works now. Keeping it right is a monthly job. This is what that job is, whoever does it.</p>
+  <div class="jobs">
+    <div class="job">Log check and paid dates on every closing<span>Every deal</span></div>
+    <div class="job">Watch caps and ERA as deals come in<span>Every deal</span></div>
+    <div class="job">Switch people off when they leave, merge duplicates<span>Monthly</span></div>
+    <div class="job">Pay stub to each agent on every payout<span>Every deal</span></div>
+    <div class="job">Accountant export: portal vs bank, per agent<span>Quarterly</span></div>
+    <div class="job">Goals check-ins with each agent<span>Monthly</span></div>
+    <div class="job">Fix what breaks as the portal grows<span>As needed</span></div>
+    <div class="job">Scoreboard read: your five numbers<span>Monthly</span></div>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>You run it</h3><div class="price">$0</div><ul><li>Everything above lands on you</li><li>SOPs for each job, handed over</li><li>Your time, every month</li></ul></div>
+    <div class="card"><h3>Someone in house runs it</h3><div class="price">$0</div><ul><li>We train them on each job</li><li>SOPs for each job, handed over</li><li>You check their work</li></ul></div>
+    <div class="card"><h3>We run it</h3><div class="price">$2,000/mo</div><ul><li>Everything above, done</li><li>Your five numbers every month</li><li>Month to month, no contract</li></ul></div>
+  </div>
+  <p class="note">No decision today. We'll talk it through in mid-January, and we keep running everything free until then. You pay every agent yourself either way. We never touch the money.</p>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">One more thing</p>
+  <h2>Your 2027 goals form is ready</h2>
+  <p class="lede">About 5 minutes per agent: their 2027 number, why, what they'll do each week, and what's in the way. Answers land in one sheet you own. Good one for your first meeting in January.</p>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <p>Answer the nine, and <em>your 2026 books close clean.</em></p>
+</div></section>
+
+<footer><div class="wrap">Hunter of Homes · RunRate Partners · Figures from your live portal and its ERA preview page, checked December 21. Nothing in your saved commission records has been changed.</div></footer>
+</body>
+</html>
